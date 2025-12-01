@@ -38,7 +38,7 @@ cp .env.example .env
 Buka file .env dan sesuaikan konfigurasi database:
 
 ```
-DB_CONNECTION=mysql  DB_HOST=127.0.0.1  DB_PORT=3306  DB_DATABASE=online_story  DB_USERNAME=root  DB_PASSWORD=   `
+DB_CONNECTION=mysql  DB_HOST=127.0.0.1  DB_PORT=3306  DB_DATABASE=online_story  DB_USERNAME=root  DB_PASSWORD=
 ```
 
 ### 3\. Finalisasi Setup
