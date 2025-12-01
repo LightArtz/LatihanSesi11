@@ -27,36 +27,31 @@ npm install
 npm run dev
 ```
 
-2. Setup Environment (.env)
+### 2\. Setup Environment (.env)
+
 Duplikat file .env.example dan ubah namanya menjadi .env.
 
-Bash
-
+```
 cp .env.example .env
+```
+
 Buka file .env dan sesuaikan konfigurasi database:
 
-Ini, TOML
+```
+DB_CONNECTION=mysql  DB_HOST=127.0.0.1  DB_PORT=3306  DB_DATABASE=online_story  DB_USERNAME=root  DB_PASSWORD=   `
+```
 
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=online_story
-DB_USERNAME=root
-DB_PASSWORD=
-3. Finalisasi Setup
+### 3\. Finalisasi Setup
+
 Kembali ke terminal, jalankan perintah ini satu per satu:
 
-Bash
-
-# Generate Key Laravel
-php artisan key:generate
-
+```
+# Generate Key Laravel  php artisan key:generate
 # Pastikan Anda sudah membuat database 'online_story' di phpMyAdmin
-# Lalu jalankan migrasi tabel:
-php artisan migrate
+# Lalu jalankan migrasi tabel:  php artisan migrate
+# Jalankan Server  php artisan serve
+```
 
-# Jalankan Server
-php artisan serve
 Akses website di: http://127.0.0.1:8000
 
-Created by: Kelson Vincien
+**Created by:** Kelson Vincien
